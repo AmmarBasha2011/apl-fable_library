@@ -1,20 +1,20 @@
 {
-  "name": "fable_library",
-  "package": "fable-library",
-  "version": "1.0.0",
-  "title": "مكتبة fable_library — مكتبة fable_library للغة APL للغة APL",
-  "description": "مكتبة fable_library للغة APL. كلمات عربية للغة APL تلف حزمة fable_library.",
-  "entry": "fable_library_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fable-library"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fable_library"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fable_library"
+ "name": "fable_library",
+ "package": "fable-library",
+ "version": "1.0.0",
+ "title": "مكتبة fable_library للغة APL",
+ "description": "مكتبة fable_library للغة APL. كلمات عربية للغة APL تلف حزمة fable_library.",
+ "entry": "fable_library_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fable-library"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fable_library"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fable_library"
 }
